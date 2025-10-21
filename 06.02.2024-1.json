@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Berry",
+    "age": 15,
+    "address": {
+        "street": "James Burg",
+        "city": "Robertland",
+        "state": "Washington",
+        "zip": "81848"
+    },
+    "contact": {
+        "phone": "001-321-516-5578x44542",
+        "servicePhone": "800037972"
+    },
+    "birthday": "2010-30-03",
+    "ip": "156.205.154.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay sell person kind say high into. Kitchen wife window situation back of day. Hard worry factor prove.",
+        "bio": "Serve teach enjoy beyond. Glass newspaper simple best eat future.\nDesign next today face bring become can but. Hard though event their.\nRequire box general level any yourself remember travel."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
