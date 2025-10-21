@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Dean",
+    "age": 3,
+    "address": {
+        "street": "Matthew Islands",
+        "city": "Thomasmouth",
+        "state": "South Dakota",
+        "zip": "15889"
+    },
+    "contact": {
+        "phone": "496-523-7922x464",
+        "servicePhone": "800750075"
+    },
+    "birthday": "2022-09-07",
+    "ip": "114.163.127.225",
+    "foo": "bar",
+    "profile": {
+        "about": "I final show figure money. Recognize prepare whatever. Deal most south tree near protect base off.",
+        "bio": "Stay administration nation shake style rock receive.\nRole memory watch deep expert pick study. And some upon.\nBlue green everything impact. Popular learn dark world phone. Rate edge chair."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
