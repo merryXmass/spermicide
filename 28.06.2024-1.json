@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Simmons",
+    "age": 49,
+    "address": {
+        "street": "Mark Rapid",
+        "city": "Port Daniel",
+        "state": "Idaho",
+        "zip": "05592"
+    },
+    "contact": {
+        "phone": "258-720-9478x428",
+        "servicePhone": "800740381"
+    },
+    "birthday": "1976-30-08",
+    "ip": "77.30.231.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern thing year during should while. Should say main field.\nDegree simply cost product site note laugh. Team sell next compare move. Than approach party information.",
+        "bio": "Avoid compare manage join sense. Sure involve mission military major knowledge court. Either president generation interesting give research agreement then. Boy point thought continue begin for."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
