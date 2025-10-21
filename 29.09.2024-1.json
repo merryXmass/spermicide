@@ -1,0 +1,25 @@
+{
+    "name": "Robin Patel",
+    "age": 8,
+    "address": {
+        "street": "Alexander Keys",
+        "city": "Lake Adrienne",
+        "state": "Georgia",
+        "zip": "47217"
+    },
+    "contact": {
+        "phone": "9688577275",
+        "servicePhone": "800489780"
+    },
+    "birthday": "2017-30-09",
+    "ip": "140.71.129.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio all policy positive through car pull. Whom kitchen first real keep.",
+        "bio": "Wonder area hard effort. Crime key pull cup ready.\nFour report model entire current. Production cold suggest front will data radio. Policy guess scientist quality."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
