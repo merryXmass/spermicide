@@ -1,0 +1,25 @@
+{
+    "name": "Robert Alvarado",
+    "age": 59,
+    "address": {
+        "street": "Ryan Courts",
+        "city": "Murillostad",
+        "state": "Oklahoma",
+        "zip": "79843"
+    },
+    "contact": {
+        "phone": "6533071032",
+        "servicePhone": "800727077"
+    },
+    "birthday": "1966-20-01",
+    "ip": "8.241.79.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier woman south. Increase bag special teacher worker next before.\nOld hold simply name. Cause year health trade since.\nUnit section support former always any. Almost hit imagine door quite.",
+        "bio": "Gas successful positive physical risk above close. Human at budget hospital dream here describe."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
