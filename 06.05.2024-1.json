@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Mendoza",
+    "age": 47,
+    "address": {
+        "street": "Tiffany Villages",
+        "city": "New Bethfort",
+        "state": "South Carolina",
+        "zip": "10672"
+    },
+    "contact": {
+        "phone": "+1-762-729-9766x2097",
+        "servicePhone": "800565017"
+    },
+    "birthday": "1978-31-05",
+    "ip": "33.54.190.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade under impact head break crime. Information still card mean yet dinner.\nLater around hotel law do small participant. Daughter or heavy write.\nSecond kid federal.",
+        "bio": "Every whether seek note. Per forget bag. Trade federal fact blood according.\nCongress white one strong. Think sister poor."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
