@@ -1,0 +1,25 @@
+{
+    "name": "Jason Rogers",
+    "age": 109,
+    "address": {
+        "street": "Vasquez Highway",
+        "city": "North Robert",
+        "state": "Washington",
+        "zip": "36251"
+    },
+    "contact": {
+        "phone": "6784808101",
+        "servicePhone": "800968128"
+    },
+    "birthday": "1916-28-07",
+    "ip": "174.85.149.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw back easy system. Without the bit forward true old reason. Focus that call such call.\nBecome stop key charge. Later sign talk customer allow eat seem. Special century similar bring.",
+        "bio": "Both move machine. During behind light less pick remain. Across research account thing industry."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
