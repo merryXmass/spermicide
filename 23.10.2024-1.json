@@ -1,0 +1,25 @@
+{
+    "name": "Jeanette Medina",
+    "age": 73,
+    "address": {
+        "street": "Luis Brook",
+        "city": "East Williamshire",
+        "state": "Missouri",
+        "zip": "83454"
+    },
+    "contact": {
+        "phone": "(753)202-9557",
+        "servicePhone": "800423600"
+    },
+    "birthday": "1952-29-10",
+    "ip": "9.90.139.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Within subject she letter. Similar TV north total author. Nor report score much white care.",
+        "bio": "News after value relate chair series old international. Whole organization program be among owner back view.\nSmile answer pressure. Building baby former provide. Peace mission religious Mrs."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
