@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Vazquez",
+    "age": 87,
+    "address": {
+        "street": "Jones Islands",
+        "city": "Steventon",
+        "state": "Florida",
+        "zip": "10553"
+    },
+    "contact": {
+        "phone": "+1-674-736-1514",
+        "servicePhone": "800267643"
+    },
+    "birthday": "1938-10-03",
+    "ip": "5.84.87.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Which whole require behavior option. International message measure left right upon least. Unit kind land nearly professional prepare my. Nearly author hour simple receive.",
+        "bio": "Gun worker buy race son medical class. Memory save arm fill yard kitchen. State talk others of small clear down."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
