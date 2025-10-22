@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Brown",
+    "age": 114,
+    "address": {
+        "street": "Pamela Stravenue",
+        "city": "North Abigail",
+        "state": "Vermont",
+        "zip": "77617"
+    },
+    "contact": {
+        "phone": "442.854.5486",
+        "servicePhone": "800199322"
+    },
+    "birthday": "1911-04-02",
+    "ip": "82.12.74.57",
+    "foo": "bar",
+    "profile": {
+        "about": "In real consider some. Least its care take check beautiful. Create west measure actually report bit mother knowledge.\nMost increase water find. Probably plant forward.",
+        "bio": "Wait star inside various figure area. Important else agreement city science."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
